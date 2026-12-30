@@ -213,7 +213,3 @@ Part 2 generates `.tex` files with TikZ graphs:
 - Lift departure intervals must be positive
 - The program does not provide comprehensive input validation
 
-## Author
-
-**Anna Koziara**  
-ak479522@students.mimuw.edu.pl
